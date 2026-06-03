@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to semantic versioning mapping onto the system configuration digits format `V.XX.XX.XX.XX`.
 
+## [V.01.00.01.00] - 2026-06-03
+
+### Added
+- **Project Documentation**: Created a detailed, professional, and visually structured `README.md` to guide developers through setup, core capabilities, architecture, scripts, and workflows.
+- **Repository Setup**: Initialized and configured `.gitignore` to prevent committing build outputs (`dist/`) and node packages.
+- **GitHub Launch**: Pushed the local repository to GitHub (`https://github.com/Obeidat98/Process-Commander.git`).
+
 ## [V.01.00.00.00] - 2026-06-02
 
 ### Added
